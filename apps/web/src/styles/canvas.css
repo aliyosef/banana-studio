@@ -1,0 +1,96 @@
+@import '@xyflow/react/dist/style.css';
+
+/* Theme React Flow with Banana Studio tokens. */
+.react-flow {
+  --xy-background-color: var(--bg);
+  --xy-edge-stroke-default: var(--border-strong);
+  --xy-edge-stroke-width-default: 2;
+  --xy-edge-stroke-selected-default: var(--primary);
+  --xy-connectionline-stroke-default: var(--primary-text);
+  --xy-connectionline-stroke-width-default: 2;
+  --xy-handle-background-color-default: var(--primary);
+  --xy-handle-border-color-default: var(--bg);
+  --xy-selection-background-color-default: oklch(0.6 0.12 152 / 0.08);
+  --xy-selection-border-default: 1px dashed var(--primary);
+}
+
+.react-flow__attribution {
+  display: none;
+}
+
+/* Handles — themed connection dots */
+.react-flow__handle {
+  width: 11px;
+  height: 11px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 2px solid var(--primary);
+  transition: background 140ms var(--ease-out), transform 140ms var(--ease-out);
+}
+.react-flow__handle:hover,
+.react-flow__handle.connectionindicator:hover {
+  background: var(--primary);
+  transform: scale(1.25);
+}
+.react-flow__handle-left {
+  inset-inline-start: -6px;
+}
+.react-flow__handle-right {
+  inset-inline-end: -6px;
+}
+
+/* Edges */
+.react-flow__edge-path {
+  stroke-linecap: round;
+}
+.react-flow__edge.selected .react-flow__edge-path,
+.react-flow__edge:focus .react-flow__edge-path {
+  stroke: var(--primary);
+}
+.react-flow__edge.animated .react-flow__edge-path {
+  stroke: var(--primary-text);
+}
+
+/* Controls */
+.react-flow__controls {
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+.react-flow__controls-button {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  color: var(--ink);
+  width: 30px;
+  height: 30px;
+}
+.react-flow__controls-button:hover {
+  background: var(--surface-2);
+}
+.react-flow__controls-button svg {
+  fill: currentColor;
+  max-width: 14px;
+  max-height: 14px;
+}
+
+/* MiniMap */
+.react-flow__minimap {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  overflow: hidden;
+}
+.react-flow__minimap-mask {
+  fill: oklch(0 0 0 / 0.12);
+}
+
+/* Node focus ring uses our token, not the default blue */
+.react-flow__node:focus,
+.react-flow__node:focus-visible {
+  outline: none;
+}
+.react-flow__node.selected > .bs-node {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 1px var(--primary), var(--shadow-md);
+}

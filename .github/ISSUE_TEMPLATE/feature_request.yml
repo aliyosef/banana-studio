@@ -1,0 +1,65 @@
+name: Feature request
+description: Propose something the studio should be able to do.
+labels: ['enhancement']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For anything larger than a small addition, please open this first and let
+        us agree on the shape before you spend time building it.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: >
+        What are you trying to do that the studio makes hard or impossible today?
+        Describe the situation, not the solution.
+      placeholder: >
+        I run the same five prompts for every new client and retype them by hand
+        each time.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What you have in mind
+      description: How you would like it to work, from the operator's point of view.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What you tried instead
+      description: Existing features or workarounds, and why they fall short.
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where this belongs
+      options:
+        - Installer / first-run setup
+        - Sign-in and accounts
+        - Generate (Studio)
+        - Gallery and sharing
+        - Brand identity
+        - Canvas
+        - Plan / posts
+        - MCP server (agent access)
+        - Settings
+        - Documentation
+        - Something else / not sure
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - label: >
+            This keeps working offline from everything but the image provider -
+            no new mandatory third-party service.
+        - label: I am willing to open a pull request for this.

@@ -1,0 +1,52 @@
+# nginx reverse proxy for studio.example.com
+# - / (SPA)      -> frontend static server (pm2 serve) on 127.0.0.1:5173
+# - /api/        -> NestJS backend on 127.0.0.1:4000  (REST + /api/mcp + /api/health)
+# - /uploads/    -> NestJS backend (generated images / uploaded files)
+# SSL is added by certbot (--nginx), which rewrites/expands this server block.
+#
+# Because this proxy sets X-Forwarded-For, set TRUST_PROXY=1 in apps/api/.env so
+# the API rate limiter sees the real client IP instead of 127.0.0.1. Without it
+# every visitor shares one bucket and the limits fire for everyone at once.
+
+server {
+    listen 80;
+    listen [::]:80;
+    server_name studio.example.com;
+
+    # Must stay at or above the app's own ceilings, or nginx rejects the upload
+    # before the API ever sees it:
+    #   - identity file uploads  50MB per file (apps/api/src/identity/identity.module.ts)
+    #   - base64 JSON bodies     30MB          (apps/api/src/main.ts)
+    client_max_body_size 52m;
+
+    # Backend API (versioned REST, MCP, health)
+    location /api/ {
+        proxy_pass http://127.0.0.1:4000;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "upgrade";
+        proxy_read_timeout 300s;
+    }
+
+    # Generated images / uploaded files (served by the backend)
+    location /uploads/ {
+        proxy_pass http://127.0.0.1:4000;
+        proxy_set_header Host $host;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_read_timeout 120s;
+    }
+
+    # Frontend SPA (pm2 serve --spa on 5173)
+    location / {
+        proxy_pass http://127.0.0.1:5173;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+}

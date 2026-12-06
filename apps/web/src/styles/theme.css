@@ -1,0 +1,163 @@
+/* ============================================================================
+   Banana Studio — design tokens (OKLCH)
+   Mood: a photographer's darkroom at dusk. Restrained: neutral surfaces +
+   one green primary + one warm amber accent. Images are the only loud thing.
+   Two themes, each independently contrast-checked. See DESIGN.md.
+   ========================================================================== */
+
+:root {
+  /* radii — slightly crisper, modern tactile scale */
+  --r-sm: 7px;
+  --r-md: 10px;
+  --r-lg: 14px;
+  --r-xl: 18px;
+  --r-2xl: 24px;
+  --r-full: 999px;
+
+  /* motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --d-fast: 140ms;
+  --d: 200ms;
+  --d-slow: 320ms;
+
+  /* z-scale (semantic, never arbitrary) */
+  --z-base: 0;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-drawer: 300;
+  --z-modal-backdrop: 400;
+  --z-modal: 410;
+  --z-toast: 500;
+  --z-tooltip: 600;
+
+  /* type */
+  --font-ui: 'Inter Variable', 'Tajawal', system-ui, -apple-system,
+    'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, 'SFMono-Regular', monospace;
+
+  /* fixed rem scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-base: 0.9375rem;
+  --text-md: 1.0625rem;
+  --text-lg: 1.375rem;
+  --text-xl: 1.75rem;
+  --text-2xl: 2.25rem;
+}
+
+/* ---------------------------------------------------------------- DARK ---- */
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg: oklch(0.168 0.006 158);
+  --surface: oklch(0.208 0.008 158);
+  --surface-2: oklch(0.188 0.007 158);
+  --elevated: oklch(0.248 0.009 158);
+
+  --border: oklch(0.3 0.01 158);
+  --border-strong: oklch(0.38 0.012 158);
+
+  --ink: oklch(0.95 0.004 155);
+  --ink-strong: oklch(0.985 0.003 155);
+  --muted: oklch(0.7 0.01 155);
+  --faint: oklch(0.56 0.01 155);
+
+  --primary: oklch(0.585 0.14 152);
+  --primary-hover: oklch(0.64 0.145 152);
+  --primary-text: oklch(0.78 0.13 152);
+  --primary-wash: oklch(0.3 0.05 152);
+  --on-primary: oklch(0.16 0.01 155);
+
+  --accent: oklch(0.8 0.11 68);
+  --accent-text: oklch(0.82 0.105 68);
+  --accent-wash: oklch(0.32 0.05 68);
+  --on-accent: oklch(0.2 0.02 68);
+
+  --success: oklch(0.7 0.13 152);
+  --success-wash: oklch(0.3 0.05 152);
+  --warning: oklch(0.78 0.13 75);
+  --warning-wash: oklch(0.34 0.05 75);
+  --danger: oklch(0.66 0.17 27);
+  --danger-wash: oklch(0.32 0.07 27);
+  --info: oklch(0.7 0.1 230);
+  --info-wash: oklch(0.32 0.05 230);
+
+  --ring: oklch(0.78 0.13 152 / 0.55);
+  --overlay: oklch(0.1 0.01 158 / 0.62);
+
+  /* lit-from-above key light for raised surfaces */
+  --highlight: oklch(1 0 0 / 0.06);
+  --highlight-strong: oklch(1 0 0 / 0.1);
+
+  --shadow-sm: 0 1px 2px oklch(0 0 0 / 0.4);
+  --shadow-md: 0 2px 6px oklch(0 0 0 / 0.36), 0 12px 28px -16px oklch(0 0 0 / 0.55),
+    inset 0 1px 0 var(--highlight);
+  --shadow-lg: 0 8px 16px oklch(0 0 0 / 0.34), 0 24px 56px -24px oklch(0 0 0 / 0.62),
+    inset 0 1px 0 var(--highlight);
+
+  /* tactile buttons */
+  --btn-raised: inset 0 1px 0 oklch(1 0 0 / 0.13), 0 1px 2px oklch(0 0 0 / 0.45),
+    0 2px 5px -1px oklch(0 0 0 / 0.3);
+  --btn-raised-hover: inset 0 1px 0 oklch(1 0 0 / 0.16), 0 2px 4px oklch(0 0 0 / 0.45),
+    0 6px 14px -3px oklch(0 0 0 / 0.4);
+  --btn-surface: inset 0 1px 0 oklch(1 0 0 / 0.04), 0 1px 2px oklch(0 0 0 / 0.3);
+}
+
+/* --------------------------------------------------------------- LIGHT ---- */
+:root[data-theme='light'] {
+  color-scheme: light;
+
+  --bg: oklch(0.985 0 0);
+  --surface: oklch(0.972 0.002 155);
+  --surface-2: oklch(0.958 0.003 155);
+  --elevated: oklch(1 0 0);
+
+  --border: oklch(0.912 0.004 155);
+  --border-strong: oklch(0.86 0.005 155);
+
+  --ink: oklch(0.24 0.012 155);
+  --ink-strong: oklch(0.18 0.014 155);
+  --muted: oklch(0.5 0.012 155);
+  --faint: oklch(0.6 0.01 155);
+
+  --primary: oklch(0.52 0.132 151);
+  --primary-hover: oklch(0.47 0.132 151);
+  --primary-text: oklch(0.46 0.13 151);
+  --primary-wash: oklch(0.95 0.03 151);
+  --on-primary: oklch(0.99 0 0);
+
+  --accent: oklch(0.7 0.125 66);
+  --accent-text: oklch(0.5 0.11 60);
+  --accent-wash: oklch(0.95 0.04 70);
+  --on-accent: oklch(0.99 0 0);
+
+  --success: oklch(0.52 0.13 151);
+  --success-wash: oklch(0.95 0.03 151);
+  --warning: oklch(0.62 0.13 70);
+  --warning-wash: oklch(0.95 0.05 75);
+  --danger: oklch(0.55 0.18 27);
+  --danger-wash: oklch(0.95 0.04 27);
+  --info: oklch(0.55 0.1 230);
+  --info-wash: oklch(0.95 0.03 230);
+
+  --ring: oklch(0.52 0.132 151 / 0.4);
+  --overlay: oklch(0.2 0.01 158 / 0.32);
+
+  /* lit-from-above key light for raised surfaces */
+  --highlight: oklch(1 0 0 / 0.65);
+  --highlight-strong: oklch(1 0 0 / 0.9);
+
+  --shadow-sm: 0 1px 2px oklch(0 0 0 / 0.06);
+  --shadow-md: 0 1px 2px oklch(0 0 0 / 0.06), 0 8px 24px -12px oklch(0 0 0 / 0.14),
+    inset 0 1px 0 var(--highlight);
+  --shadow-lg: 0 2px 6px oklch(0 0 0 / 0.08), 0 24px 56px -22px oklch(0 0 0 / 0.2),
+    inset 0 1px 0 var(--highlight);
+
+  /* tactile buttons */
+  --btn-raised: inset 0 1px 0 oklch(1 0 0 / 0.22), 0 1px 2px oklch(0.25 0.02 158 / 0.4),
+    0 2px 5px -1px oklch(0.25 0.02 158 / 0.22);
+  --btn-raised-hover: inset 0 1px 0 oklch(1 0 0 / 0.26), 0 2px 4px oklch(0.25 0.02 158 / 0.36),
+    0 7px 16px -4px oklch(0.25 0.02 158 / 0.32);
+  --btn-surface: inset 0 1px 0 oklch(1 0 0 / 0.75), 0 1px 2px oklch(0 0 0 / 0.05);
+}

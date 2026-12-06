@@ -1,0 +1,9 @@
+# Normalise line endings so Windows and Linux contributors see the same diff.
+* text=auto eol=lf
+
+# Binary assets git must not touch.
+*.png binary
+*.jpg binary
+*.webp binary
+*.woff2 binary
+*.ico binary

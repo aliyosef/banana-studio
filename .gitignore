@@ -1,0 +1,47 @@
+# ---------------------------------------------------------------------------
+# Secrets — NEVER commit these. Copy .env.example to .env and fill it in.
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# ---------------------------------------------------------------------------
+# User content — generated images, uploads and anything a deployment creates.
+# These belong to whoever runs the instance, not to the repository.
+# ---------------------------------------------------------------------------
+apps/api/storage/
+storage/
+uploads/
+
+# ---------------------------------------------------------------------------
+# Dependencies and build output
+# ---------------------------------------------------------------------------
+node_modules/
+dist/
+build/
+.vite/
+*.tsbuildinfo
+
+# ---------------------------------------------------------------------------
+# Logs, caches, editor and OS noise
+# ---------------------------------------------------------------------------
+*.log
+npm-debug.log*
+yarn-error.log*
+.cache/
+.eslintcache
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+!.vscode/extensions.json
+
+# ---------------------------------------------------------------------------
+# Local scratch files
+# ---------------------------------------------------------------------------
+*.local
+gemini-test.png
+.impeccable/

@@ -1,0 +1,11 @@
+# Security reports must not land in the public tracker, so the blank-issue
+# escape hatch is closed and the advisory form is offered instead.
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/aliyosef/banana-studio/security/advisories/new
+    about: >
+      Please report vulnerabilities privately here, never as a public issue.
+  - name: Setup and usage questions
+    url: https://github.com/aliyosef/banana-studio/discussions
+    about: Ask in Discussions rather than opening an issue.

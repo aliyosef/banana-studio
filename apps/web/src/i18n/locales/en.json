@@ -1,0 +1,826 @@
+{
+  "common": {
+    "appName": "Banana Studio",
+    "search": "Search",
+    "searchPlaceholder": "Search projects, images, settings…",
+    "create": "Create",
+    "cancel": "Cancel",
+    "save": "Save",
+    "saved": "Saved",
+    "delete": "Delete",
+    "remove": "Remove",
+    "edit": "Edit",
+    "share": "Share",
+    "generate": "Generate",
+    "settings": "Settings",
+    "back": "Back",
+    "next": "Next",
+    "done": "Done",
+    "close": "Close",
+    "loading": "Loading…",
+    "retry": "Retry",
+    "copy": "Copy",
+    "copied": "Copied",
+    "optional": "optional",
+    "required": "required",
+    "open": "Open",
+    "more": "More",
+    "all": "All",
+    "viewAll": "View all",
+    "comingSoon": "Coming soon",
+    "error": "Something went wrong",
+    "navigation": "Navigation",
+    "expandSidebar": "Expand sidebar",
+    "collapseSidebar": "Collapse sidebar",
+    "loadError": {
+      "title": "Couldn't load this",
+      "body": "Something went wrong while loading. Check your connection and try again."
+    },
+    "accountMenu": "Account menu for {{name}}"
+  },
+  "nav": {
+    "overview": "Overview",
+    "projects": "Projects",
+    "gallery": "Gallery",
+    "settings": "Settings",
+    "mcp": "MCP Connector",
+    "installer": "Installer",
+    "workspace": "Workspace",
+    "system": "System"
+  },
+  "theme": {
+    "toggle": "Toggle theme",
+    "dark": "Dark",
+    "light": "Light"
+  },
+  "lang": {
+    "label": "Language",
+    "ar": "العربية",
+    "en": "English",
+    "switch": "Switch language"
+  },
+  "auth": {
+    "welcome": "Welcome back",
+    "subtitle": "Sign in to your studio.",
+    "email": "Email",
+    "password": "Password",
+    "signIn": "Sign in",
+    "signOut": "Sign out",
+    "signInFailed": "Sign-in failed. Check your email and password.",
+    "tagline": "Generate on-brand client imagery, calmly.",
+    "emailPlaceholder": "you@company.com",
+    "passwordChangedNotice": "Your password was changed. All sessions were signed out — please sign in again."
+  },
+  "overview": {
+    "title": "Overview",
+    "greeting": "Good to see you, {{name}}",
+    "subtitle": "Your studio at a glance.",
+    "stat": {
+      "projects": "Active projects",
+      "images": "Images this month"
+    },
+    "recentProjects": "Recent projects",
+    "recentImages": "Latest renders",
+    "quickGenerate": "Quick generate"
+  },
+  "projects": {
+    "title": "Projects",
+    "subtitle": "Each project is one client's visual identity and work.",
+    "new": "New project",
+    "count": "{{count}} project",
+    "count_other": "{{count}} projects",
+    "searchPlaceholder": "Search projects or clients…",
+    "empty": {
+      "title": "No projects yet",
+      "body": "A project holds a client, their visual identity, and every image you make for them. Create your first one to start generating.",
+      "cta": "Create your first project"
+    },
+    "emptySearch": {
+      "title": "No matches",
+      "body": "No project matches “{{query}}”."
+    },
+    "form": {
+      "createTitle": "New project",
+      "editTitle": "Edit project",
+      "projectName": "Project name",
+      "projectNamePlaceholder": "e.g. Aurora Coffee — Summer campaign",
+      "clientName": "Client name",
+      "clientNamePlaceholder": "e.g. Aurora Coffee Co.",
+      "clientDetails": "Client details",
+      "clientDetailsPlaceholder": "Industry, audience, tone, do's and don'ts…",
+      "brandIdentity": "Visual identity",
+      "brandIdentityHint": "Upload logo, palette, references or a brand guide. These guide every generation in this project.",
+      "identityOpen": "Open the Identity tab",
+      "identityAfterCreate": "Create the project first — then upload the logo, palette and brand guides from its Identity tab.",
+      "uploadCta": "Drop files or browse",
+      "accent": "Project color",
+      "create": "Create project",
+      "save": "Save changes",
+      "status": "Status"
+    },
+    "card": {
+      "images": "{{count}} images",
+      "lastActive": "Active {{when}}",
+      "open": "Open project"
+    },
+    "status": {
+      "active": "Active",
+      "draft": "Draft",
+      "archived": "Archived"
+    },
+    "tab": {
+      "overview": "Overview",
+      "generate": "Generate",
+      "canvas": "Canvas",
+      "gallery": "Gallery",
+      "plan": "Plan",
+      "identity": "Identity",
+      "tasks": "Tasks",
+      "notes": "Notes",
+      "client": "Client"
+    }
+  },
+  "studio": {
+    "title": "Generate",
+    "subtitle": "Describe what you want. Pick a model and a cost tier.",
+    "prompt": "Prompt",
+    "promptPlaceholder": "A warm overhead shot of an iced latte on a linen cloth, soft morning light, brand palette…",
+    "negative": "Avoid",
+    "negativePlaceholder": "blurry, text, watermark, distorted hands…",
+    "reference": "Reference images",
+    "referenceHint": "Pulled from this project's identity. Toggle which inform the render.",
+    "model": "Model",
+    "tier": "Cost tier",
+    "aspect": "Aspect ratio",
+    "count": "Images",
+    "countDown": "Fewer images",
+    "countUp": "More images",
+    "seed": "Seed",
+    "seedPlaceholder": "random",
+    "generate": "Generate",
+    "generating": "Generating…",
+    "error": "Generation failed. Try rephrasing your prompt.",
+    "estimate": "Est. {{cost}} · {{time}}",
+    "identity": {
+      "title": "Visual identity",
+      "subtitle": "Choose which brand data and files guide the generation.",
+      "clientText": "Brand description",
+      "palette": "Colors",
+      "referenceImages": "Reference images",
+      "guides": "Brand guides (PDF)",
+      "noFiles": "No identity files yet — upload logos or design files in the Identity tab.",
+      "finalPrompt": "Final prompt (editable)",
+      "finalPromptPlaceholder": "Your prompt, enriched with the selected brand context…",
+      "attached": "{{count}} reference",
+      "attached_plural": "{{count}} references",
+      "reset": "Reset to auto",
+      "editedNote": "Edited manually — sent exactly as written."
+    },
+    "refs": {
+      "title": "Reference images",
+      "add": "Add reference image",
+      "hint": "Upload your own images (logo, product, photo…) to edit or steer this generation. Sent to the model as references.",
+      "onlyImages": "Only image files are supported.",
+      "max": "Up to {{count}} reference images.",
+      "uploadFailed": "Upload failed. Try again."
+    },
+    "results": "Results",
+    "history": "Session history",
+    "empty": {
+      "title": "Your canvas is ready",
+      "body": "Write a prompt above and press Generate. Results appear here, newest first.",
+      "tip": "Tip: reference the project palette and the mood, not just the subject."
+    },
+    "tile": {
+      "regenerate": "Regenerate",
+      "variations": "Variations",
+      "upscale": "Upscale",
+      "share": "Share",
+      "download": "Download",
+      "delete": "Delete",
+      "prompt": "Prompt",
+      "details": "Details"
+    },
+    "resHint": "Bigger, sharper output. 2K/4K require Nano Banana Pro.",
+    "placeholderNotice": "No API key is set, so these are placeholder gradients — nothing was generated. Add a Gemini API key in Settings → API & Models to render real images."
+  },
+  "model": {
+    "label": "Model",
+    "pro": {
+      "name": "Nano Banana Pro",
+      "desc": "Highest fidelity and prompt adherence. Up to 4K."
+    },
+    "v21": {
+      "name": "Nano Banana 2.1",
+      "desc": "The everyday default. Strong quality, up to 4K."
+    },
+    "v2": {
+      "name": "Nano Banana 2",
+      "desc": "Previous generation. Fast, 0.5K to 4K."
+    },
+    "v2lite": {
+      "name": "Nano Banana 2 Lite",
+      "desc": "Fastest and cheapest. Drafts and iteration."
+    },
+    "base": {
+      "name": "Nano Banana",
+      "desc": "Legacy. Kept so older images stay reproducible."
+    }
+  },
+  "tier": {
+    "label": "Cost tier",
+    "standard": {
+      "name": "Standard",
+      "desc": "Real-time priority. Full price.",
+      "eta": "~8s"
+    },
+    "flex": {
+      "name": "Flex",
+      "desc": "Slight wait, lower cost.",
+      "eta": "~30s"
+    },
+    "batch": {
+      "name": "Batch",
+      "desc": "Queued, cheapest. Best for bulk.",
+      "eta": "~5m"
+    }
+  },
+  "gallery": {
+    "title": "Gallery",
+    "subtitle": "Finished work across all projects.",
+    "projectSubtitle": "Finished work for this project.",
+    "filterProject": "Project",
+    "filterModel": "Model",
+    "filterShared": "Shared only",
+    "empty": {
+      "title": "Nothing here yet",
+      "body": "Images you keep from the studio show up here, ready to share with clients."
+    },
+    "share": "Share",
+    "download": "Download",
+    "downloadStarted": "Download started",
+    "downloadFailed": "Couldn't download the image",
+    "downloadUnavailable": "No file to download yet",
+    "closePreview": "Close preview",
+    "copyLink": "Copy link",
+    "linkCopied": "Share link copied",
+    "shared": "Shared",
+    "unshare": "Stop sharing",
+    "unshared": "Share link revoked",
+    "unshareFailed": "Couldn't revoke the share link",
+    "shareTitle": "Share image",
+    "shareBody": "Anyone with this link can view and download the image. No sign-in needed.",
+    "shareLink": "Share link",
+    "shareCreating": "Creating a link…",
+    "shareFailed": "Couldn't create a share link",
+    "copyFailed": "Couldn't copy to the clipboard — select the link and copy it manually",
+    "shareExpiry": "Link expires",
+    "shareExpiryHint": "Changing this creates a new link. The previous one stops working.",
+    "deleteConfirm": {
+      "title": "Delete this image?",
+      "body": "The image and any share link for it are removed for good. This can't be undone."
+    },
+    "deleted": "Image deleted",
+    "variationRunning": "Creating a variation…",
+    "variationDone": "Variation added to this project",
+    "upscaleRunning": "Upscaling…",
+    "upscaleDone": "Upscaled image added to this project",
+    "expiry": {
+      "never": "Never",
+      "7d": "In 7 days",
+      "30d": "In 30 days"
+    },
+    "placeholder": "Placeholder"
+  },
+  "plan": {
+    "title": "Plan",
+    "subtitle": "Schedule posts, run campaigns, and track results.",
+    "newCampaign": "New campaign",
+    "newPost": "New post",
+    "editPost": "Edit post",
+    "editCampaign": "Edit campaign {{name}}",
+    "allPosts": "All posts",
+    "untitled": "Untitled post",
+    "paid": "Paid",
+    "paidPromo": "Paid promotion",
+    "budget": "Budget",
+    "image": "Image",
+    "noImages": "No generated images in this project yet.",
+    "postTitle": "Title",
+    "postTitlePlaceholder": "Internal title for this post…",
+    "campaign": "Campaign",
+    "noCampaign": "No campaign",
+    "caption": "Caption",
+    "captionPlaceholder": "The post caption / copy…",
+    "platforms": "Platforms",
+    "scheduleAt": "Publish date",
+    "reminder": "Reminder",
+    "remindNow": "Send now",
+    "reminderHint": "You'll get an email reminder at this time (requires SMTP configured in Settings → Email).",
+    "reminderSet": "Reminder set",
+    "reminderSent": "Reminder sent to {{email}}",
+    "noEmail": "No email address on your account.",
+    "results": "Results",
+    "saveFailed": "Couldn't save",
+    "confirmDeletePost": "Delete this post?",
+    "confirmDeleteCampaign": "Delete this campaign? Its posts stay but become uncategorized.",
+    "campaignName": "Campaign name",
+    "campaignNamePlaceholder": "e.g. Summer Launch",
+    "campaignDesc": "Description",
+    "startDate": "Start date",
+    "endDate": "End date",
+    "color": "Color",
+    "campaignNameRequired": "Campaign name is required",
+    "campaignDatesRequired": "Start and end dates are required",
+    "col": {
+      "post": "Post",
+      "platforms": "Platforms",
+      "schedule": "Schedule",
+      "status": "Status",
+      "results": "Results"
+    },
+    "status": {
+      "draft": "Draft",
+      "scheduled": "Scheduled",
+      "published": "Published"
+    },
+    "metric": {
+      "impressions": "Impressions",
+      "reach": "Reach",
+      "likes": "Likes",
+      "comments": "Comments",
+      "shares": "Shares",
+      "clicks": "Clicks",
+      "spend": "Spend"
+    },
+    "empty": {
+      "title": "No posts yet",
+      "body": "Add a post to schedule generated images across platforms and track their results."
+    },
+    "downloadImage": "Download",
+    "replaceUpload": "Upload new",
+    "replaceGallery": "From gallery",
+    "removeImage": "Remove image",
+    "uploadImage": "Upload image",
+    "chooseFromGallery": "Choose from gallery"
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Configure the studio. Changes apply everywhere.",
+    "section": {
+      "general": "General",
+      "api": "API & Models",
+      "generation": "Generation defaults",
+      "email": "Email",
+      "members": "Members",
+      "billing": "Usage & Billing",
+      "account": "Password"
+    },
+    "email": {
+      "smtpTitle": "SMTP server",
+      "smtpHint": "Used to send post reminders and notifications.",
+      "host": "Host",
+      "port": "Port",
+      "user": "Username",
+      "pass": "Password",
+      "passPlaceholder": "SMTP password",
+      "from": "From address",
+      "secure": "Use TLS/SSL",
+      "sendTest": "Send test",
+      "testSent": "Test email sent to {{email}}",
+      "testFailed": "Test failed",
+      "saveFailed": "Couldn't save",
+      "templatesTitle": "Email templates",
+      "templatesHint": "Reusable email bodies with placeholders such as {{sample}}.",
+      "newTemplate": "New template",
+      "templateName": "Template name",
+      "templateSubject": "Subject",
+      "templateBody": "Body",
+      "templateVars": "Placeholders: {{vars}}",
+      "templateRequired": "Name and subject are required",
+      "passUndecryptable": "A password is stored but can't be decrypted — ENCRYPTION_KEY has changed since it was saved. Enter it again to replace it.",
+      "undecryptable": "A password is stored but can't be decrypted — ENCRYPTION_KEY has changed since it was saved. Enter the password again to replace it.",
+      "fromPlaceholder": "Banana Studio <no-reply@example.com>"
+    },
+    "general": {
+      "appearance": "Appearance",
+      "theme": "Theme",
+      "themeHint": "Dark suits long sessions; light is crisper for review.",
+      "language": "Language",
+      "languageHint": "Interface language and text direction.",
+      "profile": "Profile",
+      "displayName": "Display name"
+    },
+    "api": {
+      "title": "Nano Banana API",
+      "apiKey": "API key",
+      "apiKeyHint": "Your Nano Banana Pro secret key. Stored encrypted; used server-side only.",
+      "apiKeyPlaceholder": "nbp_live_••••••••••••••••",
+      "reveal": "Reveal",
+      "hide": "Hide",
+      "endpoint": "API endpoint",
+      "endpointHint": "Leave default unless you use a proxy.",
+      "saveFailed": "Couldn't save the API settings",
+      "undecryptable": "A key is stored but can't be decrypted — ENCRYPTION_KEY has changed since it was saved. Paste the key again to replace it."
+    },
+    "generation": {
+      "title": "Defaults",
+      "hint": "New generations start with these. You can change them per render.",
+      "defaultModel": "Default model",
+      "defaultTier": "Default cost tier",
+      "defaultAspect": "Default aspect ratio",
+      "defaultCount": "Default image count"
+    },
+    "members": {
+      "title": "Members",
+      "hint": "People who can access this studio. Each only sees projects shared with them.",
+      "invite": "Add member",
+      "you": "You",
+      "role": "Role",
+      "remove": "Remove member",
+      "removeConfirm": "Remove {{name}} from the studio?",
+      "roles": {
+        "owner": "Owner",
+        "admin": "Admin",
+        "member": "Member",
+        "viewer": "Viewer"
+      },
+      "inviteTitle": "Add a member",
+      "inviteBody": "Creates an account in this studio with the role you choose, and gives you a one-time password to pass on.",
+      "name": "Full name",
+      "namePlaceholder": "e.g. Sara Khaled",
+      "email": "Email",
+      "send": "Add member",
+      "added": "Member added",
+      "addFailed": "Couldn't add the member",
+      "removeFailed": "Couldn't remove the member",
+      "roleFailed": "Couldn't change the role",
+      "removed": "Member removed",
+      "tempTitle": "One-time password",
+      "tempBody": "Give {{name}} this password over a trusted channel. It is shown once and cannot be retrieved again.",
+      "tempLabel": "Temporary password",
+      "tempMustChange": "They'll be asked to change it right after their first sign-in.",
+      "tempCopyFailed": "Couldn't copy — select the password and copy it manually",
+      "mustChange": "Using a temporary password"
+    },
+    "billing": {
+      "title": "Usage this month",
+      "images": "Images generated",
+      "spend": "Estimated spend",
+      "byTier": "By cost tier",
+      "byModel": "By model",
+      "note": "Estimates only, from the per-image prices in the app catalog. Adjust them there if your provider pricing differs — real billing comes from Google."
+    },
+    "adminOnly": {
+      "title": "Admins only",
+      "body": "This section holds studio-wide secrets. Ask an admin or the owner to change it."
+    },
+    "account": {
+      "title": "Change password",
+      "hint": "Changing your password signs you out everywhere, including this tab.",
+      "current": "Current password",
+      "new": "New password",
+      "confirm": "Confirm new password",
+      "rules": "At least 12 characters, with a letter and a digit.",
+      "submit": "Change password",
+      "mismatch": "The two new passwords don't match.",
+      "tooWeak": "Use at least 12 characters, with at least one letter and one digit.",
+      "changed": "Password changed. Sign in again with your new one.",
+      "failed": "Couldn't change the password",
+      "mustChangeTitle": "Set your own password",
+      "mustChangeBody": "You're still signed in with the one-time password you were given. Change it before you do anything else.",
+      "mustChangeCta": "Change it now"
+    }
+  },
+  "mcp": {
+    "title": "MCP Connector",
+    "subtitle": "Connect Banana Studio to Claude and other MCP clients.",
+    "status": {
+      "connected": "Connected",
+      "idle": "Ready",
+      "disconnected": "Off"
+    },
+    "intro": "Full read/write control over your studio, exposed as MCP tools: an agent can read a project's brand identity, generate on-brand images (logo auto-attached), build and run node canvases, upload images, manage tasks, and plan campaigns, posts and reminder emails — all on your behalf.",
+    "endpoint": "Server URL",
+    "token": "Access token",
+    "regenerate": "Regenerate token",
+    "regenerateConfirm": "Regenerate the token? Existing clients will need the new one.",
+    "copyConfig": "Copy config",
+    "configCopied": "MCP config copied",
+    "configFor": "Config for {{client}}",
+    "tools": "Exposed tools",
+    "clients": "Connected clients",
+    "noClients": "No clients connected yet. Copy the config into Claude Code to start.",
+    "toolGroup": {
+      "projects": "Projects & identity",
+      "generation": "Generation",
+      "canvas": "Canvas (full control)"
+    },
+    "toolList": {
+      "listProjects": "List all projects",
+      "createProject": "Create a project with client details",
+      "getIdentity": "Read a project's full brand identity (colors, logo, docs)",
+      "generate": "Generate images from a prompt",
+      "listImages": "List a project's images",
+      "share": "Create a share link for an image",
+      "createCanvas": "Create a complete canvas for a project",
+      "applyTemplate": "Apply a canvas template",
+      "addNode": "Add a node (prompt / generate / image / edit / identity)",
+      "connectNodes": "Connect one node's output to another's input",
+      "runCanvas": "Run the whole canvas and collect results",
+      "copyCanvas": "Copy a canvas from one project to another"
+    },
+    "lastSeen": "Last seen {{when}}",
+    "howItWorks": "How it works",
+    "howItWorksSub": "Behaviors that apply across every tool.",
+    "workflows": "Example workflows",
+    "workflowsSub": "Common recipes that chain several tools end-to-end.",
+    "toolsSub": "{{count}} tools across {{groups}} groups — full read/write control.",
+    "paramsLabel": "Arguments",
+    "regenerateTitle": "Regenerate the access token?",
+    "regenerated": "New token generated — update your connected clients.",
+    "regenerateFailed": "Couldn't regenerate the token",
+    "adminOnly": {
+      "title": "Admins only",
+      "body": "The MCP connector exposes a token with full access to this studio. Ask an admin or the owner for the connection details."
+    },
+    "copyFailed": "Couldn't copy — select the config and copy it manually",
+    "tokenShownOnce": "The token is shown only once, when it is created. Regenerate to get a new one you can copy — every connected client will need it."
+  },
+  "installer": {
+    "title": "Set up Banana Studio",
+    "subtitle": "A few details and your studio is ready.",
+    "step": {
+      "database": "Database",
+      "admin": "Admin account",
+      "review": "Review",
+      "done": "Done"
+    },
+    "database": {
+      "title": "Connect your database",
+      "hint": "Banana Studio stores everything in your own MySQL database.",
+      "host": "Host",
+      "port": "Port",
+      "name": "Database name",
+      "user": "Username",
+      "password": "Password",
+      "test": "Test connection",
+      "testing": "Testing…",
+      "ok": "Connection successful",
+      "fail": "Couldn't connect. Check the details."
+    },
+    "admin": {
+      "title": "Create the owner account",
+      "hint": "This account owns the studio and can invite others.",
+      "name": "Your name",
+      "email": "Email",
+      "password": "Password",
+      "confirm": "Confirm password"
+    },
+    "review": {
+      "title": "Review & install",
+      "hint": "We'll create the schema and your owner account.",
+      "database": "Database",
+      "admin": "Admin",
+      "install": "Install now",
+      "installing": "Installing…"
+    },
+    "done": {
+      "title": "You're all set",
+      "body": "Your studio is ready. Sign in to start creating.",
+      "cta": "Go to studio"
+    },
+    "closed": {
+      "title": "Already set up",
+      "hint": "This studio has been installed. Setup runs only once — sign in to continue.",
+      "cta": "Go to sign in"
+    }
+  },
+  "command": {
+    "placeholder": "Type a command or search…",
+    "empty": "No results.",
+    "group": {
+      "navigation": "Navigation",
+      "projects": "Projects",
+      "actions": "Actions",
+      "preferences": "Preferences"
+    },
+    "action": {
+      "newProject": "Create new project",
+      "generate": "Open generate studio",
+      "toggleTheme": "Toggle dark / light",
+      "switchLang": "Switch language",
+      "settings": "Open settings",
+      "mcp": "Open MCP connector"
+    }
+  },
+  "time": {
+    "now": "just now",
+    "today": "today",
+    "yesterday": "yesterday",
+    "minsAgo": "{{count}}m ago",
+    "hoursAgo": "{{count}}h ago",
+    "daysAgo": "{{count}}d ago",
+    "weeksAgo": "{{count}}w ago"
+  },
+  "identity": {
+    "visual": "Visual identity",
+    "documents": "Brand documents",
+    "documentsHint": "Briefs, brand guides, tone-of-voice docs, specs — anything that defines this client. Kept as context for every generation.",
+    "upload": "Upload files",
+    "uploadTypes": "PDF, DOC, TXT, ZIP, images · up to 50MB each",
+    "empty": "No documents yet",
+    "emptyBody": "Add the client's brief or brand guide so every render stays on-brand.",
+    "download": "Download",
+    "count_one": "{{count}} file",
+    "count_other": "{{count}} files",
+    "uploaded": "Uploaded {{name}}",
+    "uploadFailed": "Couldn't upload the file",
+    "downloadFailed": "Couldn't download the file",
+    "removeFailed": "Couldn't remove the file",
+    "downloadOne": "Download {{name}}",
+    "removeOne": "Remove {{name}}"
+  },
+  "aspect": {
+    "square": "Square",
+    "portrait": "Portrait",
+    "landscape": "Landscape",
+    "wide": "Wide",
+    "story": "Story"
+  },
+  "format": {
+    "label": "Format",
+    "platform": "Platform",
+    "dimensions": "Dimensions",
+    "choose": "Choose a format",
+    "carousel": "Carousel",
+    "carouselHint": "Generates several images of the same idea at this size.",
+    "category": {
+      "social": "Social media",
+      "web": "Website",
+      "background": "Backgrounds",
+      "print": "Print"
+    },
+    "name": {
+      "square": "Square post",
+      "portrait": "Portrait post",
+      "post": "Feed post",
+      "story": "Story / Reel",
+      "reel": "Reel / Video",
+      "carousel": "Carousel",
+      "cover": "Cover",
+      "header": "Header",
+      "banner": "Banner",
+      "thumbnail": "Thumbnail",
+      "pin": "Pin",
+      "ad": "Ad",
+      "hero": "Hero image",
+      "ogImage": "Social share (OG)",
+      "fullBg": "Full-screen background",
+      "favicon": "Icon / Favicon",
+      "card": "Card",
+      "wallDesktop": "Desktop",
+      "wallMobile": "Mobile",
+      "wallTablet": "Tablet",
+      "wall4k": "Desktop 4K",
+      "a4Portrait": "A4 portrait",
+      "a4Landscape": "A4 landscape",
+      "poster": "Poster",
+      "squarePrint": "Square",
+      "businessCard": "Business card"
+    }
+  },
+  "tasks": {
+    "title": "Tasks",
+    "subtitle": "Plan and track work for this project with your team.",
+    "add": "Add task",
+    "addPlaceholder": "What needs doing?",
+    "empty": "No tasks yet",
+    "emptyBody": "Add the first task to start organizing work with your team.",
+    "columnEmpty": "Nothing here",
+    "status": {
+      "todo": "To do",
+      "doing": "In progress",
+      "review": "Review",
+      "done": "Done"
+    },
+    "statusLabel": "Status",
+    "assignee": "Assignee",
+    "unassigned": "Unassigned",
+    "subtasks": "Subtasks",
+    "addSubtask": "Add a subtask",
+    "comments": "Comments",
+    "noComments": "No comments yet.",
+    "commentPlaceholder": "Write a comment…",
+    "send": "Send",
+    "description": "Description",
+    "descriptionPlaceholder": "Add details, links, acceptance criteria…",
+    "moveTo": "Move to",
+    "created": "Created {{when}}",
+    "delete": "Delete task",
+    "count_one": "{{count}} task",
+    "count_other": "{{count}} tasks",
+    "removeSubtask": "Remove subtask {{title}}"
+  },
+  "notes": {
+    "title": "Notes",
+    "subtitle": "Shared notes the whole team can see.",
+    "placeholder": "Write a note for the team…",
+    "post": "Post note",
+    "empty": "No notes yet",
+    "emptyBody": "Jot down decisions, briefs, or reminders the team should see.",
+    "delete": "Delete note",
+    "postFailed": "Couldn't post the note",
+    "deleteFailed": "Couldn't delete the note"
+  },
+  "canvas": {
+    "title": "Canvas",
+    "open": "Open canvas",
+    "back": "Back to project",
+    "model": "Canvas model",
+    "run": "Run canvas",
+    "running": "Running…",
+    "fit": "Fit view",
+    "addNode": "Add node",
+    "templates": "Templates",
+    "fromIdentity": "From project identity",
+    "useBrand": "Brand identity",
+    "copyToProject": "Copy node to project",
+    "copyCanvas": "Copy canvas to project",
+    "copiedNode": "Node copied to {{project}}",
+    "copiedCanvas": "Canvas copied to {{project}}",
+    "listSubtitle": "Each canvas is a separate generation flow. Create as many as you need — name them, open, copy, or delete.",
+    "newCanvas": "New canvas",
+    "untitled": "Canvas",
+    "rename": "Rename",
+    "deleteCanvas": "Delete canvas",
+    "deleteConfirm": {
+      "title": "Delete this canvas?",
+      "body": "\"{{name}}\" and all its nodes will be permanently removed. This can't be undone."
+    },
+    "openCanvas": "Open canvas",
+    "emptyTitle": "No canvases yet",
+    "emptyBody2": "Create your first canvas to start building a node-based generation flow for this project.",
+    "copySuffix": "copy",
+    "nodes_one": "{{count}} node",
+    "nodes_other": "{{count}} nodes",
+    "node": {
+      "prompt": "Prompt",
+      "generate": "Generate",
+      "image": "Image",
+      "edit": "AI edit",
+      "note": "Note",
+      "palette": "Project colors",
+      "brand": "Brand identity"
+    },
+    "promptPlaceholder": "Describe the idea…",
+    "notePlaceholder": "Write a note…",
+    "image": {
+      "upload": "Upload or drop an image",
+      "replace": "Replace image"
+    },
+    "generateRun": "Generate",
+    "editRun": "Apply",
+    "rerun": "Re-run",
+    "instruction": "Instruction",
+    "instructionPlaceholder": "e.g. warmer background, remove the cup…",
+    "result": "Result",
+    "noModel": "Model",
+    "op": {
+      "edit": "Edit",
+      "inpaint": "Inpaint",
+      "variation": "Variation",
+      "upscale": "Upscale",
+      "removebg": "Remove background",
+      "outpaint": "Expand"
+    },
+    "empty": "Empty canvas",
+    "emptyBody": "Add a node or start from a template to build your generation flow.",
+    "delete": "Delete node",
+    "duplicate": "Duplicate",
+    "connectHint": "Drag from a node's handle to connect it to another.",
+    "tpl": {
+      "blank": "Blank canvas",
+      "blankDesc": "Start from scratch.",
+      "text2image": "Text → Image",
+      "text2imageDesc": "A prompt feeding one generation.",
+      "editUpscale": "Image → Edit → Upscale",
+      "editUpscaleDesc": "Refine then upscale an image.",
+      "carousel": "Carousel set",
+      "carouselDesc": "One idea, three coordinated frames.",
+      "product": "Product pipeline",
+      "productDesc": "Generate, cut out, then upscale a product shot."
+    },
+    "resolution": "Resolution",
+    "resLabel": "{{res}}",
+    "runError": {
+      "needPrompt": "Connect a prompt node first.",
+      "needImage": "Connect an image or generate node first."
+    }
+  },
+  "share": {
+    "download": "Download",
+    "notFoundTitle": "Image unavailable",
+    "notFoundBody": "This image doesn't exist or the share link has expired."
+  }
+}

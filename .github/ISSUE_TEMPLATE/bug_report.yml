@@ -1,0 +1,86 @@
+name: Bug report
+description: Something behaves differently from what the README or the UI promises.
+labels: ['bug']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. The more precisely you can describe what you did,
+        the faster this gets fixed.
+
+        **Never paste an API key, a database URL or a JWT secret into an issue.**
+        Redact them first.
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you saw, and what you expected instead.
+      placeholder: |
+        I clicked Generate with two reference images attached.
+        Expected: four results. Got: a 500 and an empty grid.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Numbered steps, starting from a fresh sign-in.
+      placeholder: |
+        1. Sign in as the owner account
+        2. Open a project, go to Generate
+        3. ...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where in the app
+      options:
+        - Installer / first-run setup
+        - Sign-in and accounts
+        - Generate (Studio)
+        - Gallery and sharing
+        - Brand identity
+        - Canvas
+        - Plan / posts
+        - MCP server (agent access)
+        - Settings
+        - Something else / not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant log output
+      description: >
+        From the API process, and the browser console if the problem is visual.
+        This is rendered as code, so no backticks are needed.
+      render: shell
+
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The commit SHA or release tag you are running.
+      placeholder: v1.0.0
+
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Node version, database, and how you are running it.
+      placeholder: Node 22.11, MariaDB 11.4, local dev server
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I removed every secret from the text and logs above.
+          required: true
+        - label: I searched the existing issues and this is not a duplicate.
+          required: true
