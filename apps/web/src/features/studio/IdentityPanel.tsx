@@ -204,7 +204,6 @@ export function IdentityPanel({
               value={finalPrompt}
               onChange={(e) => onOverride(e.target.value)}
               rows={4}
-              dir="auto"
               className="font-mono text-[0.8125rem] leading-relaxed"
               placeholder={t('studio.identity.finalPromptPlaceholder')}
             />

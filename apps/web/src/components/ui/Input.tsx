@@ -62,12 +62,22 @@ export const Textarea = forwardRef<
   HTMLTextAreaElement,
   TextareaHTMLAttributes<HTMLTextAreaElement> & { invalid?: boolean }
 >(function Textarea({ className, invalid, ...props }, ref) {
+  // Textareas hold free user text — prompts, notes, captions, client briefs.
+  // Left alone, a Latin paragraph typed into the Arabic (RTL) layout inherits
+  // the paragraph direction and its trailing punctuation lands at the wrong end
+  // ("…photography." renders as ".…photography").
+  //
+  // `unicode-bidi: plaintext` rather than dir="auto": both fix the Latin case,
+  // but dir="auto" falls back to LTR when the field is empty, which would left-
+  // align an Arabic placeholder in the Arabic UI. plaintext falls back to the
+  // inherited direction instead, and resolves per line, so a note that mixes an
+  // Arabic line with a Latin one gets both right.
   return (
     <textarea
       ref={ref}
       className={cn(
         control,
-        'min-h-24 resize-y px-3.5 py-3 text-base leading-relaxed',
+        'min-h-24 resize-y px-3.5 py-3 text-base leading-relaxed [unicode-bidi:plaintext]',
         invalid && 'border-danger focus:border-danger focus:ring-danger/30',
         className,
       )}

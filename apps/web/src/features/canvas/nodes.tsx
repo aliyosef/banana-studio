@@ -171,7 +171,7 @@ export function PromptNode({ id, data, selected }: NodeProps) {
       {inHandle}
       <NodeShell id={id} selected={selected} icon={<Type className="size-3.5" />} title={t('canvas.node.prompt')} hue={255} width={250}>
         <textarea
-          className="nodrag nowheel min-h-20 w-full resize-none rounded-md border border-border bg-bg px-2.5 py-2 text-xs leading-relaxed text-ink outline-none focus:border-border-strong focus:ring-2 focus:ring-ring"
+          className="nodrag nowheel min-h-20 w-full resize-none rounded-md border border-border bg-bg px-2.5 py-2 text-xs leading-relaxed text-ink [unicode-bidi:plaintext] outline-none focus:border-border-strong focus:ring-2 focus:ring-ring"
           value={d.text}
           placeholder={t('canvas.promptPlaceholder')}
           onChange={(e) => update(canvasId, id, { text: e.target.value })}
@@ -417,7 +417,7 @@ export function NoteNode({ id, data, selected }: NodeProps) {
         </button>
       </header>
       <textarea
-        className="nodrag nowheel min-h-16 w-full resize-none bg-transparent px-2.5 pb-2.5 text-xs leading-relaxed text-ink-strong outline-none placeholder:text-ink/50"
+        className="nodrag nowheel min-h-16 w-full resize-none bg-transparent px-2.5 pb-2.5 text-xs leading-relaxed text-ink-strong [unicode-bidi:plaintext] outline-none placeholder:text-ink/50"
         value={d.text}
         placeholder={t('canvas.notePlaceholder')}
         onChange={(e) => update(canvasId, id, { text: e.target.value })}
