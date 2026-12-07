@@ -227,7 +227,7 @@ export function ProjectIdentity() {
           <div className="flex h-24">
             {project.palette.map((c, i) => (
               <div key={i} className="group relative flex-1" style={{ background: c }}>
-                <span className="absolute inset-inline-start-2 bottom-2 rounded bg-black/30 px-1.5 py-0.5 font-mono text-[0.625rem] text-white/90 opacity-0 backdrop-blur-sm transition-opacity group-hover:opacity-100" dir="ltr">
+                <span className="absolute start-2 bottom-2 rounded bg-black/30 px-1.5 py-0.5 font-mono text-[0.625rem] text-white/90 opacity-0 backdrop-blur-sm transition-opacity group-hover:opacity-100" dir="ltr">
                   {c.replace('oklch(', '').replace(')', '')}
                 </span>
               </div>

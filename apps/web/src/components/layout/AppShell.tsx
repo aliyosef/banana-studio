@@ -33,7 +33,7 @@ export function AppShell() {
         <RDialog.Portal>
           <RDialog.Overlay className="fixed inset-0 z-[var(--z-drawer)] bg-[var(--overlay)] backdrop-blur-[2px] data-[state=open]:animate-[fade-in_180ms_var(--ease-out)] lg:hidden" />
           <RDialog.Content
-            className="fixed inset-block-0 inset-inline-start-0 z-[var(--z-drawer)] data-[state=open]:animate-[fade-in_180ms_var(--ease-out)] lg:hidden"
+            className="fixed inset-y-0 start-0 z-[var(--z-drawer)] data-[state=open]:animate-[fade-in_180ms_var(--ease-out)] lg:hidden"
             aria-describedby={undefined}
           >
             <RDialog.Title className="sr-only">{t('common.navigation')}</RDialog.Title>

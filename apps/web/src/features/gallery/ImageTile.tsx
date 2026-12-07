@@ -142,7 +142,7 @@ export function ImageTile({
         {/* A gradient is not a render. Mark it, or an operator with no API key
             scrolls a gallery of placeholders believing the model produced them. */}
         {image.placeholder && (
-          <div className="absolute inset-inline-end-2 top-2">
+          <div className="absolute end-2 top-2">
             <Badge tone="warning" icon={<KeyRound className="size-3" />}>
               {t('gallery.placeholder')}
             </Badge>
@@ -150,7 +150,7 @@ export function ImageTile({
         )}
 
         {image.shared && (
-          <div className="absolute inset-inline-start-2 top-2">
+          <div className="absolute start-2 top-2">
             <Badge tone="accent" icon={<Check className="size-3" />}>
               {t('gallery.shared')}
             </Badge>

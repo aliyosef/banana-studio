@@ -71,7 +71,7 @@ export function LoginPage() {
 
       {/* Form panel */}
       <div className="relative flex flex-col">
-        <div className="absolute inset-inline-end-4 top-4 flex items-center gap-1">
+        <div className="absolute end-4 top-4 flex items-center gap-1">
           <LangToggle />
           <ThemeToggle />
         </div>

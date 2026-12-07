@@ -222,6 +222,10 @@ export function StudioPage() {
           onChange={(e) => setPrompt(e.target.value)}
           placeholder={t('studio.promptPlaceholder')}
           rows={3}
+          /* A Latin prompt typed into the Arabic (RTL) composer would otherwise
+             inherit the paragraph direction and throw its trailing punctuation
+             to the wrong end. Matches the final-prompt box in IdentityPanel. */
+          dir="auto"
           className="min-h-28 resize-none border-0 bg-transparent text-md focus:ring-0"
           onKeyDown={(e) => {
             if ((e.metaKey || e.ctrlKey) && e.key === 'Enter') generate();

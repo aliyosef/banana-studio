@@ -41,7 +41,7 @@ function NavRow({
       {({ isActive }) => (
         <>
           {isActive && !collapsed && (
-            <span className="absolute inset-inline-start-0 h-5 w-0.5 rounded-full bg-primary" />
+            <span className="absolute start-0 h-5 w-0.5 rounded-full bg-primary" />
           )}
           <span className="shrink-0">{icon}</span>
           {!collapsed && <span className="truncate">{label}</span>}

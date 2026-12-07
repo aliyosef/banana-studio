@@ -36,7 +36,7 @@ export const Select = forwardRef<HTMLSelectElement, SelectProps>(function Select
           </option>
         ))}
       </select>
-      <ChevronDown className="pointer-events-none absolute top-1/2 size-4 -translate-y-1/2 text-faint inset-inline-end-3" />
+      <ChevronDown className="pointer-events-none absolute top-1/2 size-4 -translate-y-1/2 text-faint end-3" />
     </div>
   );
 });

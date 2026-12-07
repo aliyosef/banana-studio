@@ -29,7 +29,7 @@ export function ProjectCard({ project }: { project: Project }) {
               />
             ))}
           </div>
-          <div className="absolute inset-inline-end-3 top-3">
+          <div className="absolute end-3 top-3">
             <Badge tone={statusTone[project.status]} dot>
               {t(`projects.status.${project.status}`)}
             </Badge>

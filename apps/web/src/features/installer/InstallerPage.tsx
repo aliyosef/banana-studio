@@ -114,7 +114,7 @@ export function InstallerPage() {
             'radial-gradient(90% 70% at 50% -10%, oklch(0.4 0.07 152 / 0.18), transparent 60%)',
         }}
       />
-      <div className="absolute inset-inline-end-4 top-4 flex items-center gap-1">
+      <div className="absolute end-4 top-4 flex items-center gap-1">
         <LangToggle />
         <ThemeToggle />
       </div>

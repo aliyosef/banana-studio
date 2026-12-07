@@ -41,6 +41,11 @@ import { MODELS, TIERS, type ModelId, type TierId } from '@/lib/types';
 import { formatById, displayRatio } from '@/lib/formats';
 import { cn } from '@/lib/cn';
 
+/** Compact in-node control. The shared Select reserves ps-3.5/pe-10 for a
+    full-size field; at h-8 that padding is wider than the chevron needs and
+    clips the label ("Batch" rendered as "Batc"). */
+const COMPACT_SELECT = 'nodrag h-8 ps-2.5 pe-8 text-xs';
+
 const inHandle = (
   <Handle type="target" position={Position.Left} className="!top-[2.05rem]" />
 );
@@ -53,7 +58,7 @@ function ModelSelect({ value, onChange }: { value: ModelId; onChange: (m: ModelI
   return (
     <Select
       aria-label={t('canvas.noModel')}
-      className="nodrag h-8 text-xs"
+      className={COMPACT_SELECT}
       value={value}
       onChange={(e) => onChange(e.target.value as ModelId)}
       options={MODELS.map((m) => ({ value: m.id, label: modelLabel(m.id, t) }))}
@@ -69,7 +74,7 @@ function ResolutionSelect({ value, onChange }: { value: string; onChange: (r: st
   return (
     <Select
       aria-label={t('canvas.resolution')}
-      className="nodrag h-8 text-xs"
+      className={COMPACT_SELECT}
       value={value}
       onChange={(e) => onChange(e.target.value)}
       options={RESOLUTIONS.map((r) => ({ value: r, label: t('canvas.resLabel', { res: r }) }))}
@@ -220,7 +225,7 @@ export function GenerateNode({ id, data, selected }: NodeProps) {
           <div className="flex gap-2">
             <Select
               aria-label={t('tier.label')}
-              className="nodrag h-8 flex-1 text-xs"
+              className={cn(COMPACT_SELECT, 'flex-1')}
               value={d.tier}
               onChange={(e) => update(canvasId, id, { tier: e.target.value as TierId })}
               options={TIERS.map((ti) => ({ value: ti.id, label: t(`tier.${ti.id}.name`) }))}
@@ -354,7 +359,7 @@ export function EditNode({ id, data, selected }: NodeProps) {
         <div className="flex flex-col gap-2">
           <Select
             aria-label={t('canvas.instruction')}
-            className="nodrag h-8 text-xs"
+            className={COMPACT_SELECT}
             value={d.op}
             onChange={(e) => update(canvasId, id, { op: e.target.value })}
             options={EDIT_OPS.map((op) => ({ value: op, label: t(`canvas.op.${op}`) }))}
