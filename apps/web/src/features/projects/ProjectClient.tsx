@@ -18,8 +18,14 @@ export function ProjectClient() {
         <div className="flex items-center gap-4 border-b border-border p-5">
           <Avatar name={project.clientName} hue={200} size={52} />
           <div className="min-w-0 flex-1">
-            <h2 className="truncate text-lg font-semibold text-ink-strong">{project.clientName}</h2>
-            <p className="truncate text-sm text-muted">{project.name}</p>
+            {/* dir="auto" so a Latin client name keeps its own punctuation
+                order inside the Arabic (RTL) layout. */}
+            <h2 dir="auto" className="truncate text-lg font-semibold text-ink-strong">
+              {project.clientName}
+            </h2>
+            <p dir="auto" className="truncate text-sm text-muted">
+              {project.name}
+            </p>
           </div>
           <Badge tone={statusTone[project.status]} dot>
             {t(`projects.status.${project.status}`)}

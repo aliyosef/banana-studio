@@ -12,6 +12,29 @@ built in, so Claude Code and other agents can drive the whole thing.
 
 ---
 
+<p align="center">
+  <img src="docs/screenshots/generate.png" alt="The Generate screen: the prompt box, the model, cost-tier, resolution and format controls, and the brand identity that is folded into every prompt" width="100%">
+</p>
+
+<p align="center"><em>Writing a prompt for a client project. The brand description and palette below the box are appended to every request, so the model never has to be reminded who the client is.</em></p>
+
+|  |  |
+|---|---|
+| <img src="docs/screenshots/overview.png" alt="Studio overview with active project count and recent projects" width="100%"> | <img src="docs/screenshots/projects.png" alt="Project list, each card showing the client palette and status" width="100%"> |
+| **Overview** — what is active, what was rendered lately. | **Projects** — one per client, each with its own palette and status. |
+| <img src="docs/screenshots/brand-identity.png" alt="Brand identity tab with colours and uploaded identity files" width="100%"> | <img src="docs/screenshots/canvas.png" alt="Node canvas for chaining prompts and reference images" width="100%"> |
+| **Brand identity** — the colours, logos and files the generator reads from. | **Canvas** — chain prompts and references into a node graph. |
+| <img src="docs/screenshots/arabic-rtl.png" alt="The same Generate screen in Arabic, laid out right to left" width="100%"> | <img src="docs/screenshots/dark-mode.png" alt="The Generate screen in dark mode" width="100%"> |
+| **Arabic** — a real right-to-left layout, not a mirrored English one. | **Dark mode** — every screen, both themes. |
+
+<p align="center">
+  <img src="docs/screenshots/mcp-connector.png" alt="MCP Connector page showing the ready-to-paste client configuration" width="100%">
+</p>
+
+<p align="center"><em>The built-in MCP server. Paste the config into Claude Code and an agent can read a client's identity, generate on-brand images, and run the canvas on your behalf.</em></p>
+
+---
+
 ## Requirements
 
 | | |

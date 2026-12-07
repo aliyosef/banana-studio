@@ -31,9 +31,16 @@ export function ProjectLayout() {
       <div className="flex min-w-0 items-center gap-2.5">
         <span className="size-2.5 shrink-0 rounded-[4px]" style={{ background: project.accent }} />
         <div className="flex min-w-0 items-center gap-2">
-          <span className="truncate text-sm font-semibold text-ink-strong">{project.name}</span>
+          {/* Client and project names are user text: in an RTL page the
+              paragraph direction would otherwise throw their punctuation to
+              the wrong end ("Aurora Coffee Co." → ".Aurora Coffee Co"). */}
+          <span dir="auto" className="truncate text-sm font-semibold text-ink-strong">
+            {project.name}
+          </span>
           <span className="hidden text-faint sm:inline">·</span>
-          <span className="hidden truncate text-sm text-muted sm:inline">{project.clientName}</span>
+          <span dir="auto" className="hidden truncate text-sm text-muted sm:inline">
+            {project.clientName}
+          </span>
         </div>
       </div>
     ) : null,
@@ -59,12 +66,16 @@ export function ProjectLayout() {
             <Avatar name={project.clientName} hue={200} size={40} />
             <div className="flex min-w-0 flex-col">
               <div className="flex items-center gap-2">
-                <h1 className="truncate text-lg font-semibold text-ink-strong">{project.name}</h1>
+                <h1 dir="auto" className="truncate text-lg font-semibold text-ink-strong">
+                  {project.name}
+                </h1>
                 <Badge tone={statusTone[project.status]} dot>
                   {t(`projects.status.${project.status}`)}
                 </Badge>
               </div>
-              <p className="truncate text-sm text-muted">{project.clientName}</p>
+              <p dir="auto" className="truncate text-sm text-muted">
+                {project.clientName}
+              </p>
             </div>
           </div>
 

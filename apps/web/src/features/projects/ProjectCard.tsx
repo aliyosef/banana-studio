@@ -38,8 +38,14 @@ export function ProjectCard({ project }: { project: Project }) {
 
         <div className="flex flex-1 flex-col gap-3 p-4">
           <div className="flex flex-col gap-0.5">
-            <h3 className="truncate font-semibold text-ink-strong">{project.name}</h3>
-            <p className="truncate text-sm text-muted">{project.clientName}</p>
+            {/* dir="auto" so a Latin client name keeps its own punctuation
+                order inside the Arabic (RTL) layout. */}
+            <h3 dir="auto" className="truncate font-semibold text-ink-strong">
+              {project.name}
+            </h3>
+            <p dir="auto" className="truncate text-sm text-muted">
+              {project.clientName}
+            </p>
           </div>
 
           <div className="mt-auto flex items-center justify-between text-xs text-muted">
